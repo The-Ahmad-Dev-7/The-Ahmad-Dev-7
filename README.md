@@ -6,11 +6,11 @@
 
 <br/>
 
-<a href="https://github.com/TheAhmad-Dev">
-<img src="https://img.shields.io/badge/GITHUB-THEAHMAD--DEV-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+<a href="https://github.com/The-Ahmad-Dev-7">
+<img src="https://img.shields.io/badge/GITHUB-THE--AHMAD--DEV--7-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 <img src="https://img.shields.io/badge/LOCATION-LAHORE%2C%20PAKISTAN-3B0764?style=for-the-badge&logo=googlemaps&logoColor=E9D5FF" alt="Location"/>
-<img src="https://komarev.com/ghpvc/?username=TheAhmad-Dev&style=for-the-badge&color=A855F7&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=The-Ahmad-Dev-7&style=for-the-badge&color=A855F7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <br/><br/>
 
@@ -92,8 +92,8 @@ const ahmad = {
 
 <div align="center">
 
-<a href="https://github.com/TheAhmad-Dev/NexChat">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-NEXCHAT-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="NexChat repository"/>
+<a href="https://github.com/The-Ahmad-Dev-7/NexChat">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=The-Ahmad-Dev-7&repo=NexChat&theme=midnight-purple&hide_border=true&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7" width="80%" alt="NexChat repository card"/>
 </a>
 
 </div>
@@ -112,15 +112,20 @@ A full stack mobile messaging app with real-time communication.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/TheAhmad-Dev?style=for-the-badge&logo=github&color=7E22CE&labelColor=1A1028" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="NexChat stars"/>
-<img src="https://img.shields.io/github/last-commit/TheAhmad-Dev/NexChat?style=for-the-badge&logo=git&logoColor=white&color=C026D3&labelColor=1A1028" alt="Last commit"/>
+<img src="https://img.shields.io/github/followers/The-Ahmad-Dev-7?style=for-the-badge&logo=github&color=7E22CE&labelColor=1A1028" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="NexChat stars"/>
+<img src="https://img.shields.io/github/last-commit/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=git&logoColor=white&color=C026D3&labelColor=1A1028" alt="Last commit"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/languages/top/TheAhmad-Dev/NexChat?style=for-the-badge&logo=typescript&logoColor=white&color=7E22CE&labelColor=1A1028" alt="Top language"/>
-<img src="https://img.shields.io/github/commit-activity/m/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="Monthly commits"/>
-<img src="https://img.shields.io/github/repo-size/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=C026D3&labelColor=1A1028" alt="Repository size"/>
+<img src="https://img.shields.io/github/languages/top/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=typescript&logoColor=white&color=7E22CE&labelColor=1A1028" alt="Top language"/>
+<img src="https://img.shields.io/github/commit-activity/m/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="Monthly commits"/>
+<img src="https://img.shields.io/github/repo-size/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=C026D3&labelColor=1A1028" alt="Repository size"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=The-Ahmad-Dev-7&show_icons=true&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7&rank_icon=github" width="48%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Ahmad-Dev-7&layout=compact&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF" width="42%" alt="Most used languages"/>
 
 </div>
 
@@ -167,7 +172,7 @@ I believe growth comes from consistency, curiosity and learning from mistakes. G
 
 <div align="center">
 
-<a href="https://github.com/TheAhmad-Dev">
+<a href="https://github.com/The-Ahmad-Dev-7">
 <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20CODE-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/ahmed-ishfaq-289800363/">
