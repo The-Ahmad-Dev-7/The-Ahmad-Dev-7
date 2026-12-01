@@ -112,13 +112,15 @@ A full stack mobile messaging app with real-time communication.
 
 <div align="center">
 
-<img src="./profile-summary-card-output/radical/3-stats.svg" width="48%" alt="GitHub statistics"/>
-<img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="48%" alt="Repositories per language"/>
+<img src="https://img.shields.io/github/followers/TheAhmad-Dev?style=for-the-badge&logo=github&color=7E22CE&labelColor=1A1028" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="NexChat stars"/>
+<img src="https://img.shields.io/github/last-commit/TheAhmad-Dev/NexChat?style=for-the-badge&logo=git&logoColor=white&color=C026D3&labelColor=1A1028" alt="Last commit"/>
 
 <br/>
 
-<img src="./profile-summary-card-output/radical/4-productive-time.svg" width="48%" alt="Productive time"/>
-<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="48%" alt="Most committed languages"/>
+<img src="https://img.shields.io/github/languages/top/TheAhmad-Dev/NexChat?style=for-the-badge&logo=typescript&logoColor=white&color=7E22CE&labelColor=1A1028" alt="Top language"/>
+<img src="https://img.shields.io/github/commit-activity/m/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="Monthly commits"/>
+<img src="https://img.shields.io/github/repo-size/TheAhmad-Dev/NexChat?style=for-the-badge&logo=github&color=C026D3&labelColor=1A1028" alt="Repository size"/>
 
 </div>
 
