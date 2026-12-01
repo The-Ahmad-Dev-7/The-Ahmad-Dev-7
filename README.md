@@ -2,6 +2,9 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=FULL-STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%26%20MOBILE%20DEVELOPMENT&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad — Full-Stack Software Engineer" />
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20MOBILE%20%7C%20FULL%20STACK&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad profile banner"/>
 
 <!-- PROFESSIONAL TYPING ANIMATION -->
