@@ -92,8 +92,8 @@ const ahmad = {
 
 <div align="center">
 
-<a href="https://github.com/The-Ahmad-Dev-7/NexChat">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=The-Ahmad-Dev-7&repo=NexChat&theme=midnight-purple&hide_border=true&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7" width="80%" alt="NexChat repository card"/>
+<a href="https://github.com/The-Ahmad-Dev-7/Nexachat">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=The-Ahmad-Dev-7&repo=Nexachat&theme=midnight-purple&hide_border=true&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7" width="80%" alt="NexChat repository card"/>
 </a>
 
 </div>
@@ -102,6 +102,7 @@ const ahmad = {
 
 A full stack mobile messaging app with real-time communication.
 
+- **Repositories:** [Frontend](https://github.com/The-Ahmad-Dev-7/Nexachat) · [Backend](https://github.com/The-Ahmad-Dev-7/Nexachat-backend)
 - **Stack:** React Native, Expo, Node.js, Express.js, TypeScript, MongoDB, Socket.IO
 - **Features:** Real-time chat, notifications, and image, video and document sharing
 - **Goals:** Responsive UI, reliable performance and solid error handling
@@ -112,15 +113,15 @@ A full stack mobile messaging app with real-time communication.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/The-Ahmad-Dev-7?style=for-the-badge&logo=github&color=7E22CE&labelColor=1A1028" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="NexChat stars"/>
-<img src="https://img.shields.io/github/last-commit/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=git&logoColor=white&color=C026D3&labelColor=1A1028" alt="Last commit"/>
+<img src="https://img.shields.io/github/last-commit/The-Ahmad-Dev-7/Nexachat-backend?style=for-the-badge&logo=nodedotjs&logoColor=white&color=7E22CE&labelColor=1A1028&label=backend" alt="Backend last commit"/>
+<img src="https://img.shields.io/github/stars/The-Ahmad-Dev-7/Nexachat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="NexChat stars"/>
+<img src="https://img.shields.io/github/last-commit/The-Ahmad-Dev-7/Nexachat?style=for-the-badge&logo=git&logoColor=white&color=C026D3&labelColor=1A1028" alt="Last commit"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/languages/top/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=typescript&logoColor=white&color=7E22CE&labelColor=1A1028" alt="Top language"/>
-<img src="https://img.shields.io/github/commit-activity/m/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="Monthly commits"/>
-<img src="https://img.shields.io/github/repo-size/The-Ahmad-Dev-7/NexChat?style=for-the-badge&logo=github&color=C026D3&labelColor=1A1028" alt="Repository size"/>
+<img src="https://img.shields.io/github/languages/top/The-Ahmad-Dev-7/Nexachat?style=for-the-badge&logo=typescript&logoColor=white&color=7E22CE&labelColor=1A1028" alt="Top language"/>
+<img src="https://img.shields.io/github/commit-activity/m/The-Ahmad-Dev-7/Nexachat?style=for-the-badge&logo=github&color=A855F7&labelColor=1A1028" alt="Monthly commits"/>
+<img src="https://img.shields.io/github/repo-size/The-Ahmad-Dev-7/Nexachat?style=for-the-badge&logo=github&color=C026D3&labelColor=1A1028" alt="Repository size"/>
 
 <br/>
 
@@ -174,6 +175,9 @@ I believe growth comes from consistency, curiosity and learning from mistakes. G
 
 <a href="https://github.com/The-Ahmad-Dev-7">
 <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20CODE-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://the-ahmad.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20SITE-A855F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/ahmed-ishfaq-289800363/">
 <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-3B0764?style=for-the-badge&logo=linkedin&logoColor=E9D5FF" alt="LinkedIn"/>
