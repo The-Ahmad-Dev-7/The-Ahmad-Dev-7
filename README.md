@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=FULL%20STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%7C%20MOBILE&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=200&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%7C%20MOBILE&descSize=13&descAlignY=60&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad profile banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=850&height=65&lines=FULL+STACK+SOFTWARE+ENGINEER;REACT+JS+%7C+REACT+NATIVE+%7C+EXPO;NODE.JS+%7C+TYPESCRIPT+%7C+SQL+%7C+MONGODB;BUILDING+PRACTICAL+SOFTWARE" alt="Professional developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2200&pause=1200&color=C084FC&center=true&vCenter=true&repeat=true&width=700&height=45&lines=FULL+STACK+SOFTWARE+ENGINEER;REACT+JS+%7C+REACT+NATIVE+%7C+EXPO;NODE.JS+%7C+TYPESCRIPT+%7C+SQL+%7C+MONGODB;BUILDING+PRACTICAL+SOFTWARE" alt="Professional developer introduction"/>
 
 <br/>
 
@@ -190,7 +190,7 @@ I believe growth comes from consistency, curiosity and learning from mistakes. G
 
 **Have an idea, a project, or an interesting technical challenge? Let's connect.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:86198F,80:C026D3,100:090014&height=150&section=footer&animation=fadeIn" width="100%" alt="Purple gradient footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:86198F,80:C026D3,100:090014&height=150&section=footer" width="100%" alt="Purple gradient footer"/>
 
 <sub>Designed with curiosity. Built one project at a time.</sub>
 
