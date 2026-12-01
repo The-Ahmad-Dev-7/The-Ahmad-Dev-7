@@ -93,7 +93,7 @@ const ahmad = {
 <div align="center">
 
 <a href="https://github.com/TheAhmad-Dev/NexChat">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=TheAhmad-Dev&repo=NexChat&theme=midnight-purple&hide_border=true&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7" width="80%" alt="NexChat repository card"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-NEXCHAT-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="NexChat repository"/>
 </a>
 
 </div>
@@ -112,12 +112,13 @@ A full stack mobile messaging app with real-time communication.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TheAhmad-Dev&bg_color=0D0618&color=C084FC&line=A855F7&point=FFFFFF&area=true&area_color=6B21A8&hide_border=true&custom_title=AHMAD%20%2F%2F%20DEVELOPMENT%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
+<img src="./profile-summary-card-output/radical/3-stats.svg" width="48%" alt="GitHub statistics"/>
+<img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="48%" alt="Repositories per language"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=TheAhmad-Dev&show_icons=true&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7&rank_icon=github" width="48%" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheAhmad-Dev&layout=compact&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF" width="42%" alt="Most used programming languages"/>
+<img src="./profile-summary-card-output/radical/4-productive-time.svg" width="48%" alt="Productive time"/>
+<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="48%" alt="Most committed languages"/>
 
 </div>
 
