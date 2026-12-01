@@ -1,14 +1,8 @@
-
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=FULL-STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%26%20MOBILE%20DEVELOPMENT&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad — Full-Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=FULL%20STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%7C%20MOBILE&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad profile banner"/>
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:7E22CE,80:C026D3,100:090014&height=230&section=header&text=MUHAMMAD%20AHMAD&fontSize=46&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20MOBILE%20%7C%20FULL%20STACK&descSize=13&descAlignY=57&descColor=E9D5FF" width="100%" alt="Muhammad Ahmad profile banner"/>
-
-<!-- PROFESSIONAL TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=850&height=65&lines=SOFTWARE+ENGINEERING+STUDENT;MOBILE+APPLICATION+DEVELOPER;REACT+NATIVE+%7C+EXPO+%7C+NODE.JS;BUILDING+PRACTICAL+SOFTWARE" alt="Professional developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=850&height=65&lines=FULL+STACK+SOFTWARE+ENGINEER;REACT+JS+%7C+REACT+NATIVE+%7C+EXPO;NODE.JS+%7C+TYPESCRIPT+%7C+SQL+%7C+MONGODB;BUILDING+PRACTICAL+SOFTWARE" alt="Professional developer introduction"/>
 
 <br/>
 
@@ -24,81 +18,69 @@
 
 </div>
 
+---
 
+## 01. About Me
 
- 01.  ABOUT ME
+I'm **Muhammad Ahmad**, a **Full Stack Software Engineer** and Software Engineering student based in Lahore, Pakistan. I build modern web and mobile applications and enjoy turning real-world problems into clean, reliable software.
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=550&height=35&lines=Software+Engineering+Student;Mobile+%26+Full-Stack+Developer;Turning+Ideas+Into+Solutions" alt="Professional animated introduction"/>
-
-</div>
-
-I'm **Muhammad Ahmad**, a Software Engineering student passionate about building modern applications and solving real-world problems through technology.
-
+- 🌐 **Web:** React JS, HTML, CSS, Tailwind CSS
 - 📱 **Mobile:** React Native & Expo
-- ⚙️ **Backend:** Node.js, Express & TypeScript
-- 🗄️ **Database:** MongoDB & Firebase
+- ⚙️ **Backend:** Node.js, Express.js & TypeScript
+- 🗄️ **Databases:** SQL, MongoDB & Firebase
 - 🎯 **Focus:** Clean UI, scalable applications & continuous learning
 
-<div align="center">
+---
 
-*Building with purpose. Improving with every project.*
+## 02. Developer Profile
 
-</div>
-02.  DEVELOPER PROFILE
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1A1028&height=40&section=header&text=AHMAD%20%2F%2F%20DEVELOPER%20PROFILE&fontSize=15&fontColor=C084FC" width="80%" alt="Developer profile heading"/>
-
-</div>
-
+```js
 const ahmad = {
-    name: "Muhammad Ahmad",
-    role: "Software Engineering Student",
-    location: "Lahore, Pakistan",
+  name: "Muhammad Ahmad",
+  role: "Full Stack Software Engineer",
+  location: "Lahore, Pakistan",
 
-    interests: [
-        "Mobile Development",
-        "Full Stack Development",
-        "UI/UX Design",
-        "Problem Solving"
-    ],
+  specialties: ["Web Development", "Mobile Development", "REST APIs", "UI/UX"],
 
-    technologies: {
-        frontend: ["React Native", "Expo", "JavaScript", "TypeScript"],
-        backend: ["Node.js", "Express.js"],
-        databases: ["MongoDB", "Firebase", "SQL"],
-        languages: ["C++", "Java", "JavaScript", "TypeScript"]
-    },
+  technologies: {
+    web: ["React JS", "HTML", "CSS", "Tailwind CSS"],
+    mobile: ["React Native", "Expo"],
+    backend: ["Node.js", "Express.js"],
+    databases: ["SQL", "MongoDB", "Firebase"],
+    languages: ["JavaScript", "TypeScript", "C++", "Java", "SQL"]
+  },
 
-    currentFocus: "Building Better Applications",
-    mindset: "Learn, Build, Improve"
+  mindset: "Learn, Build, Improve"
 };
+```
 
+---
 
-03.  TECHNOLOGY STACK
+## 03. Technology Stack
 
 <div align="center">
 
-### MOBILE & FRONTEND DEVELOPMENT
+**Web Development**
 
-<img src="https://skillicons.dev/icons?i=react,expo,html,css,js,ts,tailwind&theme=dark" alt="Mobile and frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,js,ts&theme=dark" alt="Web technologies"/>
 
-### BACKEND DEVELOPMENT
+**Mobile Development**
+
+<img src="https://skillicons.dev/icons?i=react,expo&theme=dark" alt="Mobile technologies"/>
+
+**Backend**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend technologies"/>
 
-### DATABASES & CLOUD
+**Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase&theme=dark" alt="Database technologies"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark" alt="Database technologies"/>
 
-### PROGRAMMING LANGUAGES
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,ts&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,java,mysql&theme=dark" alt="Programming languages"/>
 
-### DEVELOPMENT TOOLS
+**Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel&theme=dark" alt="Development tools"/>
 
@@ -106,58 +88,7 @@ const ahmad = {
 
 ---
 
-04.  DEVELOPMENT WORKFLOW
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 01
-
-**PLAN**
-
-Understand the problem and define requirements.
-
-</td>
-<td align="center" width="25%">
-
-### 02
-
-**DESIGN**
-
-Create a clear and user-friendly interface.
-
-</td>
-<td align="center" width="25%">
-
-### 03
-
-**DEVELOP**
-
-Build features and integrate backend services.
-
-</td>
-<td align="center" width="25%">
-
-### 04
-
-**IMPROVE**
-
-Test, debug, and refine the solution.
-
-</td>
-</tr>
-</table>
-
-</div>
-
-I believe good software should solve real problems, deliver a smooth user experience, and remain maintainable as it grows.
-
----
-
-05.  FEATURED PROJECT
+## 04. Featured Project
 
 <div align="center">
 
@@ -167,27 +98,17 @@ I believe good software should solve real problems, deliver a smooth user experi
 
 </div>
 
-### 📱 NexChat — Messaging Application
+### 📱 NexChat: Messaging Application
 
-A mobile messaging application project focused on communication and modern mobile app functionality.
+A full stack mobile messaging app with real-time communication.
 
-**Technology stack**
-
-- React Native and Expo for the mobile frontend.
-- Node.js and Express.js for backend services.
-- TypeScript for application logic.
-- MongoDB for data storage.
-- Socket.IO for real-time communication.
-
-**Development goals**
-
-- Improve messaging and notification functionality.
-- Support image, video, and document sharing.
-- Build a consistent and responsive user interface.
-- Improve application reliability and error handling.
+- **Stack:** React Native, Expo, Node.js, Express.js, TypeScript, MongoDB, Socket.IO
+- **Features:** Real-time chat, notifications, and image, video and document sharing
+- **Goals:** Responsive UI, reliable performance and solid error handling
 
 ---
-06. GITHUB ACTIVITY
+
+## 05. GitHub Activity
 
 <div align="center">
 
@@ -196,74 +117,34 @@ A mobile messaging application project focused on communication and modern mobil
 <br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=TheAhmad-Dev&show_icons=true&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF&icon_color=A855F7&rank_icon=github" width="48%" alt="GitHub statistics"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheAhmad-Dev&layout=compact&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF" width="42%" alt="Most used programming languages"/>
 
 </div>
 
 ---
-07. GITHUB ACHIEVEMENTS
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=TheAhmad-Dev&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="95%" alt="GitHub achievements"/>
-
-</div>
-
-
-
-08.  CURRENT LEARNING PATH
+## 06. Currently Learning
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Mobile Engineering
+### 🌐 Web & Mobile
 
-- React Native components
-- Expo development workflows
-- Navigation and application structure
-- Responsive layouts
-- Media and document handling
-- Application performance
+- React JS web development
+- React Native & Expo workflows
+- Navigation, responsive layouts
+- Performance optimization
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Backend Engineering
+### ⚙️ Backend & Data
 
-- REST API development
-- Express.js and TypeScript
+- REST APIs with Express.js & TypeScript
 - Authentication and authorization
-- Database operations
+- SQL, MongoDB and Firebase
 - Real-time communication
-- Error handling
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗄️ Data & Algorithms
-
-- MongoDB and Firebase
-- SQL and relational databases
-- C++ programming
-- Java programming
-- Data structures and algorithms
-- Problem-solving techniques
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 Software Quality
-
-- Consistent UI design
-- Reusable components
-- Debugging and testing
-- Clean project organization
-- Maintainable code
-- User-focused development
 
 </td>
 </tr>
@@ -271,30 +152,24 @@ A mobile messaging application project focused on communication and modern mobil
 
 ---
 
-09. DEVELOPMENT PHILOSOPHY
+## 07. Development Philosophy
 
-<div align="center">
+I believe growth comes from consistency, curiosity and learning from mistakes. Good software should solve real problems, feel smooth to use, and stay maintainable as it grows.
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=800&height=100&lines=WRITE+CLEAN+AND+USEFUL+CODE;LEARN+SOMETHING+NEW+EVERY+DAY;BUILD+PROJECTS+THAT+SOLVE+PROBLEMS;PROGRESS+OVER+PERFECTION" alt="Animated development philosophy"/>
-
-</div>
-
-I believe growth comes from consistency, curiosity, and learning from mistakes. Every project is an opportunity to improve my skills, explore better solutions, and become a stronger developer.
+**Plan → Design → Develop → Improve**
 
 ---
 
-10.  CONNECT WITH ME
+## 08. Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/TheAhmad-Dev">
 <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20CODE-7E22CE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/ahmed-ishfaq-289800363/">
 <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-3B0764?style=for-the-badge&logo=linkedin&logoColor=E9D5FF" alt="LinkedIn"/>
 </a>
-
 <a href="https://www.instagram.com/itz__ahmad.1/">
 <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW%20ALONG-86198F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
@@ -303,15 +178,7 @@ I believe growth comes from consistency, curiosity, and learning from mistakes. 
 
 **Have an idea, a project, or an interesting technical challenge? Let's connect.**
 
-</div>
-
----
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,25:3B0764,55:86198F,80:C026D3,100:090014&height=150&section=footer&animation=fadeIn" width="100%" alt="Purple gradient footer"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&height=55&lines=BUILD+WITH+PURPOSE;LEARN+WITH+CURIOSITY;CREATE+WITH+PASSION" alt="Animated closing statement"/>
 
 <sub>Designed with curiosity. Built one project at a time.</sub>
 
